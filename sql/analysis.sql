@@ -1,4 +1,6 @@
--- OpsConsult 360: SQLite/PostgreSQL compatible analytics; monetary values are INR.
+-- OpsConsult 360: analytics verified for SQLite; monetary values are INR.
+-- PostgreSQL portability depends on column types (ROUND with a precision requires numeric).
+-- The department summary includes only projects with financial records because it uses an inner join.
 -- Project-level cost totals avoid double-counting when joining tasks or timesheets.
 WITH project_cost AS (
   SELECT project_id, SUM(planned_cost_inr) AS planned_cost,
