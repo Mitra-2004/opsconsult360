@@ -73,3 +73,8 @@ Automated [Chromium visual QA](.github/workflows/visual-qa.yml) and [public depl
 ## Recruiter interview
 
 A practical two-minute walkthrough is in [docs/INTERVIEW_DEMO.md](docs/INTERVIEW_DEMO.md): explain a delayed-project KPI, investigate departmental cost variance, identify action ownership, and propose a defensible management follow-up. Clearly identify synthetic data and separate tested features from not-yet-published artifacts.
+
+## Additional analyst guidance
+
+- [Cost variance interpretation](docs/VARIANCE_INTERPRETATION.md)
+- [Portfolio KPI reconciliation procedure](docs/PORTFOLIO_KPI_RECONCILIATION.md)
