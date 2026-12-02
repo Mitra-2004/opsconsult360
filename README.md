@@ -78,3 +78,5 @@ A practical two-minute walkthrough is in [docs/INTERVIEW_DEMO.md](docs/INTERVIEW
 
 - [Cost variance interpretation](docs/VARIANCE_INTERPRETATION.md)
 - [Portfolio KPI reconciliation procedure](docs/PORTFOLIO_KPI_RECONCILIATION.md)
+
+For a pre-review check of aggregation and join grain, consult the [reporting grain checklist](docs/metric-grain-review.md).
