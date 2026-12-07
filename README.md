@@ -82,3 +82,5 @@ A practical two-minute walkthrough is in [docs/INTERVIEW_DEMO.md](docs/INTERVIEW
 For a pre-review check of aggregation and join grain, consult the [reporting grain checklist](docs/metric-grain-review.md).
 
 Review [zero-denominator KPI handling](docs/zero-denominator-review.md) before interpreting percentages for empty or zero-budget slices.
+
+For manual KPI cross-checks, see [cost variance reconciliation](docs/variance-sign-review.md) and [dashboard filter reconciliation](docs/filter-reconciliation-procedure.md).
