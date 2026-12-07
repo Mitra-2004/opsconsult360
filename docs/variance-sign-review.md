@@ -5,3 +5,7 @@ Use actual minus planned cost, so positive cost variance is unfavorable. The REA
 ## Aggregation example
 
 Project A plans 100 and spends 110 (+10%); project B plans 900 and spends 900 (0%). Combined variance is 10 / 1,000 = 1%, not the unweighted mean of 5%. A zero-plan project with actual spending still contributes to the combined absolute variance; only its individual percentage is undefined.
+
+## Rounding check
+
+Calculate variance using unrounded source amounts and round only for presentation. If displayed project values are rounded to whole rupees, their sum may differ from the displayed portfolio total; reconcile against source precision before diagnosing a data error.
