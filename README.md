@@ -84,3 +84,7 @@ For a pre-review check of aggregation and join grain, consult the [reporting gra
 Review [zero-denominator KPI handling](docs/zero-denominator-review.md) before interpreting percentages for empty or zero-budget slices.
 
 For manual KPI cross-checks, see [cost variance reconciliation](docs/variance-sign-review.md) and [dashboard filter reconciliation](docs/filter-reconciliation-procedure.md).
+
+## Interpreting cost variance
+
+When comparing departments, calculate percentage variance as `(actual - planned) / planned × 100` only when planned cost is nonzero. Display an undefined percentage as unavailable rather than zero. Aggregate monetary totals before calculating the portfolio percentage; averaging project percentages weights small and large projects equally.
