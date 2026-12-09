@@ -14,6 +14,8 @@ for t in TABLES:
         rows=list(csv.DictReader(f))
     assert len(rows)==len(items[t]), f"Incorrect count for {t}"
     key=list(items[t][0])[0]
+    assert len({str(r[key]) for r in items[t]}) == len(items[t]), f"Duplicate database keys {t}"
+    assert len({r[key] for r in rows}) == len(rows), f"Duplicate CSV keys {t}"
     assert {str(r[key]) for r in items[t]}=={r[key] for r in rows}, f"Invalid keys {t}"
 ids={p["project_id"] for p in items["projects"]}
 assert len(ids)==60
