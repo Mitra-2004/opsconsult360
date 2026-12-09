@@ -4,6 +4,9 @@ import csv, json, sqlite3, zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
+if not __debug__:
+    raise SystemExit("Run QA without -O or PYTHONOPTIMIZE; assertions must be enabled.")
+
 ROOT=Path(__file__).resolve().parents[1]
 TABLES=("projects","tasks","financials","employees","timesheets","actions")
 with sqlite3.connect(ROOT/"sql"/"opsconsult.db") as db:
